@@ -30,14 +30,22 @@ There is no setBalance() because the balance should only change through deposit,
 ```
 
 
-QUESTION2 
-how to run
+QUESTION2
 
-
-output
-
-answers
-
+DIAGRAM
+```
+Vehicle
+├── Trotro
+├── Taxi
+└── IntercityBus
+    └── VipBus
+```
+ERROR
+```
+'getRegistrationNumber()' cannot override 'getRegistrationNumber()' in 'Vehicle'; overridden method is final
+```
+EXPLANATION
+getRegistrationNumber() is final in Vehicle, so subclasses can't override it.
 Question3 
 how to run
 
