@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 4
 public abstract class Notification {
     private final String recipient;
     private final String message;

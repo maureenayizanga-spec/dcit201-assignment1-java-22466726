@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 3
 public class Employee {
     private String name;
     private String staffId;

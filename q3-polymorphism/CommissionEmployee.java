@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 3
 public class CommissionEmployee extends Employee {
     private double salesTotal;
     private double commissionRate;

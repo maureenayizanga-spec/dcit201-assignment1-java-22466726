@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 2
 public class Vehicle {
     public static final double RATE_PER_KM = 1.50;
 

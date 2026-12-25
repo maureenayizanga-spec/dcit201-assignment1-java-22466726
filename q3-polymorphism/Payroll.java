@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 3
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0;

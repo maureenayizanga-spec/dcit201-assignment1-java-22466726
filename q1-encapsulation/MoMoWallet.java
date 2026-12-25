@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 1
 public class MoMoWallet {
     public static final double DAILY_LIMIT = 5000.0;
 

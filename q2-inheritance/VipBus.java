@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 2
 public class VipBus extends IntercityBus {
     private boolean hasWifi;
 

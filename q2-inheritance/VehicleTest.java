@@ -1,3 +1,6 @@
+// Name: Ayizanga Maureen Anuwe
+// Student ID: 22466726
+// Question: 2
 public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] vehicles = {
