@@ -31,6 +31,17 @@ There is no setBalance() because the balance should only change through deposit,
 
 
 QUESTION2
+OUTPUT 
+```
+Reg: GR-1234-24 | Capacity: 15 | Route: Madina - Legon
+Fare for 20 km: GHS 21.00
+Reg: GT-5678-23 | Capacity: 4 | A/C: Yes
+Fare for 20 km: GHS 48.00
+Reg: AS-9012-22 | Capacity: 45 | Company: STC
+Fare for 20 km: GHS 80.00
+Reg: GW-3456-25 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: Yes
+Fare for 20 km: GHS 135.00
+```
 
 DIAGRAM
 ```
