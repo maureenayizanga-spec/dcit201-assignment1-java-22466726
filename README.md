@@ -131,6 +131,8 @@ This error happens because `Notification` is an abstract class, so Java does not
 `Schedulable` is an interface because it describes an ability that only some notifications have. SMS and email can be scheduled, but push notifications cannot.
 
 
+I USED AI TOOL TO TROUBLESHOOT PRIBLEMS AND LEARN CONCEPTS I WAS UNFAMILIAR WITH
+
 
 
 
