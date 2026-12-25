@@ -97,10 +97,38 @@ Run-time polymorphism is shown by the subclasses overriding `calculatePay()` and
 Each employee prints the correct role because, although the array type is `Employee[]`, each element is still its own kind of object. `toString()` calls `getRole()`, and Java runs the version belonging to that actual object.
 
 QUESTION 4
+HOW TO RUN
+```
+cd q4
+javac *.java
+java NotificationTest
+```
 
+OUTPUT
+```
+SMS to 0241234567: Lectures resume Monday. (GHS 0.05)
+SMS to 0209876543: Lectures resume Monday. Lectur... (GHS 0.10)
+Email to ama@st.ug.edu.gh: Your results are now available... (GHS 0.00)
+Push to tok_abc12345: Quiz at 2pm today. (GHS 0.00)
+FAILED: invalid Email recipient wrong-address
+Total cost: GHS 0.15
+SMS to 0241234567 scheduled for 2027-01-11 08:00
+SMS to 0209876543 scheduled for 2027-01-11 08:00
+Email to ama@st.ug.edu.gh scheduled for 2027-01-11 08:00
+```
 
+ERROR
+```
+'Notification' is abstract; cannot be instantiated
+```
 
+ANSWER
 
+This error happens because `Notification` is an abstract class, so Java does not allow an object to be created from it directly. Its methods `getChannel()`, `isValidRecipient()` and `getCost()` have no body, so only a subclass that completes them can be created.
+
+`Notification` is an abstract class because all notifications share the same fields, getters and `send()` method, and subclasses inherit that code.
+
+`Schedulable` is an interface because it describes an ability that only some notifications have. SMS and email can be scheduled, but push notifications cannot.
 
 
 
