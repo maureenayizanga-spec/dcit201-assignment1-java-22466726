@@ -21,6 +21,13 @@ Over balance: false
 Over daily limit: false
 PIN change: true
 Caught: Phone must be 10 digits starting with 0
+Zero withdrawal: false
+Transfer to null: false
+Transfer to self: false
+Wrong old PIN: false
+Short new PIN: false
+Caught: PIN must be 4 digits
+Ama transactions: 3
 Ama Mensah (024****567): GHS 5200.00
 Kofi Boateng (020****543): GHS 300.00
 ```
@@ -111,6 +118,8 @@ SMS to 0209876543: Lectures resume Monday. Lectur... (GHS 0.10)
 Email to ama@st.ug.edu.gh: Your results are now available... (GHS 0.00)
 Push to tok_abc12345: Quiz at 2pm today. (GHS 0.00)
 FAILED: invalid Email recipient wrong-address
+FAILED: invalid SMS recipient 12345
+FAILED: invalid Push recipient abc
 Total cost: GHS 0.15
 SMS to 0241234567 scheduled for 2027-01-11 08:00
 SMS to 0209876543 scheduled for 2027-01-11 08:00
