@@ -10,7 +10,7 @@ how to run
 cd q1-encapsulation
 javac MoMoWallet.java WalletTest.java
 java WalletTest
-
+```
 OUTPUT
 ```
 Valid deposit: true
@@ -33,9 +33,9 @@ Ama Mensah (024****567): GHS 5200.00
 Kofi Boateng (020****543): GHS 300.00
 ```
 ANSWER
-```
+
 There is no setBalance() because the balance should only change through deposit, withdraw and transfer, which check the rules. There is no getPin() because the PIN is secret. If balance were public, any code could change it without a PIN, ignore the daily limit or even make it negative.
-```
+
 
 
 QUESTION2
