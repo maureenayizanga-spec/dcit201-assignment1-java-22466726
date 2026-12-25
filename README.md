@@ -12,7 +12,6 @@ javac MoMoWallet.java WalletTest.java
 java WalletTest
 
 OUTPUT
-```
 Valid deposit: true
 Invalid deposit: false
 Wrong PIN: false
