@@ -7,7 +7,7 @@ Question1
 
 how to run
 ```
-cd q1
+cd q1-encapsulation
 javac MoMoWallet.java WalletTest.java
 java WalletTest
 
@@ -33,7 +33,7 @@ There is no setBalance() because the balance should only change through deposit,
 QUESTION2
 how to run
 ```
-cd q2
+cd q2-inheritance
 javac *.java
 java VehicleTest
 ```
@@ -69,7 +69,7 @@ getRegistrationNumber() is final in Vehicle, so subclasses can't override it.
 Question3 
 how to run
 ```
-cd q3
+cd q3-polymorphism
 javac *.java
 java PayrollTest
 ```
@@ -99,7 +99,7 @@ Each employee prints the correct role because, although the array type is `Emplo
 QUESTION 4
 HOW TO RUN
 ```
-cd q4
+cd q4-abstraction
 javac *.java
 java NotificationTest
 ```
